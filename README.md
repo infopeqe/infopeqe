@@ -4,6 +4,18 @@ I build websites and web apps, and I'm still learning as I go. Most of what I ma
 
 ---
 
+## What I do
+
+- Make content and run a few channels with 100k+ subs
+- Do affiliate marketing for mobile games
+- Help channels and communities grow
+- Own Discord servers with 150k+ members combined
+- Help manage communities with 400k+ members combined
+
+Contact: [infopeqe@gmail.com](mailto:infopeqe@gmail.com)
+
+---
+
 ## Tools I use
 
 ![Python, Flask, TypeScript, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=py,flask,ts,js,html,css)
