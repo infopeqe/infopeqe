@@ -11,6 +11,7 @@ I build websites and web apps, and I'm still learning as I go. Most of what I ma
 - Help channels and communities grow
 - Own Discord servers with 150k+ members combined
 - Help manage communities with 400k+ members combined
+- Know a little about CNC, and built a simple one myself
 
 Contact: [infopeqe@gmail.com](mailto:infopeqe@gmail.com)
 
